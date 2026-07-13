@@ -1,0 +1,3 @@
+[submodule "propr"]
+	path = propr
+	url = https://github.com/jgf-dev/propr-trading-docs.git
